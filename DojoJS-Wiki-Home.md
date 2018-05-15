@@ -1,0 +1,2 @@
+# DojoJS Wiki Home
+This is the home wiki page for the DojoJS JavaScript Library. The DojoJS repository is the official holding ground of all of the library files and addons, condensed versions (signified with *.min.js), and tests. The library is open-source for anyone who wishes to learn from it’s inner workings. Even though is project is under an MIT License, it has one exception. You may **NOT** use it for commercial purposes and cannot change the code and say that it is yours. Welcome to the DojoJS Wiki!
