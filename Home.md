@@ -1,2 +1,8 @@
-# DojoJS Wiki Home
-This is the home wiki page for the DojoJS JavaScript Library. The DojoJS repository is the official holding ground of all of the library files and addons, condensed versions (signified with *.min.js), and tests. The library is open-source for anyone who wishes to learn from it’s inner workings. Even though is project is under an MIT License, it has one exception. You may **NOT** use it for commercial purposes and cannot change the code and say that it is yours. Welcome to the DojoJS Wiki!
+Welcome! This is the home page of the reference to the DojoJS JavaScript Library!
+
+If you don't know, DojoJS is a 2D Game Development Engine for browser games! You can create a canvas, draw to it, add shapes, the possibilities are endless! The creation of any game that you may want to make will be easy, AND, you can share it cross platform to all your friends! All they need is a browser to view your game in! No programming language downloads necessary! If you want to lear how to set up a workspace for this game development, go [here](https://github.com/CodeDojoOfficial/DojoJS/wiki/Workspace-Setup 'Workspace Setup').
+
+## Addons
+- DOM Addon (No current page exists yet)
+
+*Copyright &copy; 2018 by CodeDojo and/or it's individual developers. All rights reserved.*
